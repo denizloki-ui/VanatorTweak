@@ -1,0 +1,12 @@
+{
+    "version":  "9.8.21",
+    "tag":  "v9.8.21",
+    "name":  "Vanator Tweak v9.8.21",
+    "release_notes":  "[Zorunlu / Mandatory] v9.8.21: 4 katmanli gelecek-uyumlu oto-guncelleme (server manifest + mirror + version.json + SDL_app false-positive duzeltmesi)",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.21/VanatorTweakSetup.exe",
+    "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
+    "sha256":  "a4e8af8dd21c7a422c22df70eb3e32c14805d2a54bd793723a04be5a9473478a",
+    "size":  18201920,
+    "mandatory":  true,
+    "published_at":  "2026-12-29"
+}
