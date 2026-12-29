@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.22",
-    "tag":  "v9.8.22",
-    "name":  "Vanator Tweak v9.8.22",
-    "release_notes":  "[Zorunlu / Mandatory] Oyun ici FPS drop ve mikro takilma duzeltmeleri: Steam/loader-lock ve 60sn WinVerifyTrust taramalarinin optimizasyonu, arka plan DX11/registry yukunun dusurulmesi, oyun algilama ve MPO (OverlayTestMode=5) duzeltmesi.",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.22/VanatorTweakSetup.exe",
+    "version":  "9.8.23",
+    "tag":  "v9.8.23",
+    "name":  "Vanator Tweak v9.8.23",
+    "release_notes":  "[Zorunlu / Mandatory] Steam ve FPS motoru (FakeFps.hpp) orijinal davranisina geri alindi; sistem/UI/MPO/WinVerifyTrust optimizasyonlari korundu.",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.23/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "5b6a9f86e64b9b8e6dfc04c63659692d41aa54b2f97021c16b85ae254b800a82",
-    "size":  18031128,
+    "sha256":  "303fd543e3b0de8edf74cd92b55eed25e19cbcf6b5eaaad61e388b6abf08d29a",
+    "size":  17590272,
     "mandatory":  true,
     "published_at":  "2026-12-29"
 }
