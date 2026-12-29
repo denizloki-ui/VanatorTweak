@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.23",
-    "tag":  "v9.8.23",
-    "name":  "Vanator Tweak v9.8.23",
-    "release_notes":  "[Zorunlu / Mandatory] Steam ve FPS motoru (FakeFps.hpp) orijinal davranisina geri alindi; sistem/UI/MPO/WinVerifyTrust optimizasyonlari korundu.",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.23/VanatorTweakSetup.exe",
+    "version":  "9.8.24",
+    "tag":  "v9.8.24",
+    "name":  "Vanator Tweak v9.8.24",
+    "release_notes":  "[Zorunlu / Mandatory] Windows USB/bildirim sesi duzeltmeleri: USB xHCI MSI/DevicePriority ve GPU DevicePriority=3 kaldirilip temizlendi, updater MessageBeep kaldirildi ve oyun ici force-update dongusu engellendi.",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.24/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "303fd543e3b0de8edf74cd92b55eed25e19cbcf6b5eaaad61e388b6abf08d29a",
-    "size":  17590272,
+    "sha256":  "02852ab79b8a9557955604eaec9410c8c22786987f59d938a244c13c9348b8fe",
+    "size":  18033280,
     "mandatory":  true,
     "published_at":  "2026-12-29"
 }
