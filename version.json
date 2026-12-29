@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.24",
-    "tag":  "v9.8.24",
-    "name":  "Vanator Tweak v9.8.24",
-    "release_notes":  "[Zorunlu / Mandatory] Windows USB/bildirim sesi duzeltmeleri: USB xHCI MSI/DevicePriority ve GPU DevicePriority=3 kaldirilip temizlendi, updater MessageBeep kaldirildi ve oyun ici force-update dongusu engellendi.",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.24/VanatorTweakSetup.exe",
+    "version":  "9.8.25",
+    "tag":  "v9.8.25",
+    "name":  "Vanator Tweak v9.8.25",
+    "release_notes":  "[Zorunlu / Mandatory] v9.8.25: USB xHCI MSISupported temizligi, PT1M gorev/guncelleme dongusu azaltimi ve AV/imza hatali blacklist onlemi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.25/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "02852ab79b8a9557955604eaec9410c8c22786987f59d938a244c13c9348b8fe",
-    "size":  18033280,
+    "sha256":  "4aca1d479c94bb1d381b5e49572da16a9f11c765f9b527304694dd089d431fc6",
+    "size":  18072272,
     "mandatory":  true,
     "published_at":  "2026-12-29"
 }
