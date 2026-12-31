@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.26",
-    "tag":  "v9.8.26",
-    "name":  "Vanator Tweak v9.8.26",
-    "release_notes":  "[Zorunlu / Mandatory] v9.8.26: Win10/11 uyumlu Defender dislama (ExecutionPolicy Bypass + CIM/WMI fallback + surec dislama + SAC durum tespiti)",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.26/VanatorTweakSetup.exe",
+    "version":  "9.8.27",
+    "tag":  "v9.8.27",
+    "name":  "Vanator Tweak v9.8.27",
+    "release_notes":  "[Zorunlu / Mandatory] Oto GPU algilama ve guvenli +MHz GPU Boost (NVIDIA/AMD/Sicaklik koruma + Geri alma)",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.27/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "016a114c49ca55989ce32ffe0437eee95f2c83091fecd81909577f1925e93c85",
-    "size":  17935816,
+    "sha256":  "ea9e20ecc40701275ea79ba8185a796d4097a4fb8d1b454e4219744e58c94ee2",
+    "size":  18006712,
     "mandatory":  true,
-    "published_at":  "2026-12-30"
+    "published_at":  "2026-12-31"
 }
