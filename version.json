@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.27",
-    "tag":  "v9.8.27",
-    "name":  "Vanator Tweak v9.8.27",
-    "release_notes":  "[Zorunlu / Mandatory] Oto GPU algilama ve guvenli +MHz GPU Boost (NVIDIA/AMD/Sicaklik koruma + Geri alma)",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.27/VanatorTweakSetup.exe",
+    "version":  "9.8.28",
+    "tag":  "v9.8.28",
+    "name":  "Vanator Tweak v9.8.28",
+    "release_notes":  "[Zorunlu / Mandatory] Yuksek +MHz GPU Boost, FiveM P-Core/V-Cache CPU Sets, Chrome/Steam EcoQoS ve Cift CCD X3D Core Parking korumasi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.28/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "ea9e20ecc40701275ea79ba8185a796d4097a4fb8d1b454e4219744e58c94ee2",
-    "size":  18006712,
+    "sha256":  "42611f0da998c1a4781185c8e49e8d71c182d137a441421d19b47909e0c33bed",
+    "size":  17928456,
     "mandatory":  true,
     "published_at":  "2026-12-31"
 }
