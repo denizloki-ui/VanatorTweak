@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.30",
-    "tag":  "v9.8.30",
-    "name":  "Vanator Tweak v9.8.30",
-    "release_notes":  "[Zorunlu / Mandatory] v9.8.30: GPU Boost ABI/multi-GPU/restore fixleri, Akilli Cekirdek/EcoQoS PID/SMT-off ve Dual-CCD X3D korumasi, FiveM cfg/DRS/IFEO/fare polling Hz algilama, ReBAR kaldirma ve guvenli geri yukleme",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.30/VanatorTweakSetup.exe",
+    "version":  "9.8.31",
+    "tag":  "v9.8.31",
+    "name":  "Vanator Tweak v9.8.31",
+    "release_notes":  "[Zorunlu / Mandatory] v9.8.31: VNTR2 makine DPAPI key kasasi (gecici HWID/spoofer/PC adi degisiminde key kaybolmaz) ve hwid_mismatch/wrong_key_type durumunda key silme/uninstall korumasi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.31/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "dd021d0b82d5e2476cd0c6f0b8fe3697c069f7635cb0c0d475e9f9c676ee424c",
-    "size":  18194160,
+    "sha256":  "9bf433dce540183e52833fda5f385cd863159553dd2f0852381e4efa1a0f553a",
+    "size":  18033440,
     "mandatory":  true,
-    "published_at":  "2026-12-31"
+    "published_at":  "2027-01-01"
 }
