@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.34",
-    "tag":  "v9.8.34",
-    "name":  "Vanator Tweak v9.8.34",
-    "release_notes":  "[Zorunlu / Mandatory] Anti-crack derinlestirme (TLS callback NtQIP, AntiAttach, DLL bildirimleri, .text dual-hash, Watcher HWBP/DLL taramasi) ve kirilmaz UI menu key kilidi (0 FPS etkisi)",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.34/VanatorTweakSetup.exe",
+    "version":  "9.8.35",
+    "tag":  "v9.8.35",
+    "name":  "Vanator Tweak v9.8.35",
+    "release_notes":  "[Zorunlu / Mandatory] Kayitli lisans anahtarinin silinmesi / kaybolmasi, DPAPI / eszamanli yazim yarisi, erken key temizleme, yanlis NoKey oturumu ve auth_sessions / database is locked hatasi duzeltildi",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.35/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "0abe1ba329dfeea13960f36755d5492a2768e97416d8bd96e729a98f38440149",
-    "size":  17983160,
+    "sha256":  "183dff74f264135d56ac8ce53abcf61409b57d03e2789ee932e7c822456b91b8",
+    "size":  17946944,
     "mandatory":  true,
     "published_at":  "2027-01-02"
 }
