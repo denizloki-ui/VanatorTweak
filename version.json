@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.32",
-    "tag":  "v9.8.32",
-    "name":  "Vanator Tweak v9.8.32",
-    "release_notes":  "[Zorunlu / Mandatory] Baglanti dayanikliligi (TLS 1.2/1.3 + IPv6 fast-fallback + IE/sistem proxy + WinINet yedegi)",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.32/VanatorTweakSetup.exe",
+    "version":  "9.8.33",
+    "tag":  "v9.8.33",
+    "name":  "Vanator Tweak v9.8.33",
+    "release_notes":  "[Zorunlu / Mandatory] Guvenlik sertlestirme (Themida/TLS/TOCTOU/clock-rollback), No Key uzak kontrol ve kesin blacklist temizleme",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.33/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "ae555b6ae6450efa328c959e6fb0f17076db58dfe5c0ed77661740e901ea8f6b",
-    "size":  17837408,
+    "sha256":  "a017fc2df25d7415a68fd8e85820c71c2fd76eefa0e4098e6eb466dc1247662f",
+    "size":  17884768,
     "mandatory":  true,
-    "published_at":  "2027-01-01"
+    "published_at":  "2027-01-02"
 }
