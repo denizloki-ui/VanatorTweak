@@ -1,12 +1,12 @@
 {
-    "version":  "9.8.33",
-    "tag":  "v9.8.33",
-    "name":  "Vanator Tweak v9.8.33",
-    "release_notes":  "[Zorunlu / Mandatory] Guvenlik sertlestirme (Themida/TLS/TOCTOU/clock-rollback), No Key uzak kontrol ve kesin blacklist temizleme",
-    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.33/VanatorTweakSetup.exe",
+    "version":  "9.8.34",
+    "tag":  "v9.8.34",
+    "name":  "Vanator Tweak v9.8.34",
+    "release_notes":  "[Zorunlu / Mandatory] Anti-crack derinlestirme (TLS callback NtQIP, AntiAttach, DLL bildirimleri, .text dual-hash, Watcher HWBP/DLL taramasi) ve kirilmaz UI menu key kilidi (0 FPS etkisi)",
+    "download_url":  "https://github.com/denizloki-ui/VanatorTweak/releases/download/v9.8.34/VanatorTweakSetup.exe",
     "mirror_url":  "https://admin.vanatorkey.online/dl/VanatorTweakSetup.exe",
-    "sha256":  "a017fc2df25d7415a68fd8e85820c71c2fd76eefa0e4098e6eb466dc1247662f",
-    "size":  17884768,
+    "sha256":  "0abe1ba329dfeea13960f36755d5492a2768e97416d8bd96e729a98f38440149",
+    "size":  17983160,
     "mandatory":  true,
     "published_at":  "2027-01-02"
 }
